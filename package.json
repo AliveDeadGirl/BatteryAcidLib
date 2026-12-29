@@ -1,0 +1,12 @@
+{
+    "name": "com.adg.batteryacidlib",
+    "displayName": "BatteryAcidLib",
+    "version": "0.0.1",
+    "unity": "2022",
+    "description": "Personal Code Library",
+    "keywords": [
+        "library",
+        "unity"
+    ],
+    "category": "Unity"
+}

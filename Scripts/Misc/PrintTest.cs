@@ -5,10 +5,11 @@ using UnityEngine;
 public class PrintTest : MonoBehaviour
 {
     public string text = "Hello World!";
+    public bool printOnStart = true;
     // Start is called before the first frame update
     void Start()
     {
-        Print();
+        if(printOnStart){Print();}
     }
     [ContextMenu("Print")]
     public void Print()
